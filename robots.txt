@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://memoryboard.framer.website/sitemap.xml
